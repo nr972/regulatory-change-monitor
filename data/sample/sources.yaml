@@ -1,0 +1,77 @@
+sources:
+  # US Federal — RSS
+  - name: "Federal Register - Privacy & Data Protection"
+    source_type: rss
+    url: "https://www.federalregister.gov/documents/search.atom?conditions%5Btopics%5D%5B%5D=privacy"
+    jurisdiction: us_federal
+    scraper_key: rss
+    enabled: true
+    fetch_interval_minutes: 360
+
+  # US Federal — API
+  - name: "Federal Register API - Cybersecurity Rules"
+    source_type: api
+    url: "https://www.federalregister.gov/api/v1/documents.json"
+    jurisdiction: us_federal
+    scraper_key: federal_register
+    enabled: true
+    fetch_interval_minutes: 360
+    config_json:
+      topics: ["cybersecurity", "data-protection"]
+      per_page: 20
+
+  # EU
+  - name: "EUR-Lex - Data Protection & Digital"
+    source_type: rss
+    url: "https://eur-lex.europa.eu/EN/display-feed.html?rssId=TZOJCDirect&type=rss"
+    jurisdiction: eu
+    scraper_key: eurlex
+    enabled: true
+    fetch_interval_minutes: 720
+
+  # UK
+  - name: "UK ICO News & Blogs"
+    source_type: rss
+    url: "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/rss/"
+    jurisdiction: uk
+    scraper_key: uk_legislation
+    enabled: true
+    fetch_interval_minutes: 720
+
+  - name: "UK Legislation - Data Protection"
+    source_type: rss
+    url: "https://www.legislation.gov.uk/new/ukpga/data.feed"
+    jurisdiction: uk
+    scraper_key: uk_legislation
+    enabled: true
+    fetch_interval_minutes: 1440
+
+  # California
+  - name: "California CPPA News"
+    source_type: web_scrape
+    url: "https://cppa.ca.gov/announcements/"
+    jurisdiction: us_ca
+    scraper_key: state_ca
+    enabled: true
+    fetch_interval_minutes: 1440
+    config_json:
+      article_selector: "article, .news-item, .announcement"
+      title_selector: "h2 a, h3 a"
+      link_selector: "h2 a, h3 a"
+      summary_selector: "p, .excerpt"
+      date_selector: ".date, time"
+
+  # New York
+  - name: "NY DFS Press Releases"
+    source_type: web_scrape
+    url: "https://www.dfs.ny.gov/reports_and_publications/press_releases"
+    jurisdiction: us_ny
+    scraper_key: state_ny
+    enabled: true
+    fetch_interval_minutes: 1440
+    config_json:
+      article_selector: ".views-row, .press-release"
+      title_selector: "a"
+      link_selector: "a"
+      summary_selector: ".field-content p"
+      date_selector: ".date-display-single, .views-field-created"

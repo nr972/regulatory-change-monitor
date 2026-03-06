@@ -1,0 +1,17 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY pyproject.toml .
+COPY rcm_app/ rcm_app/
+COPY rcm_frontend/ rcm_frontend/
+COPY data/ data/
+COPY railway_start.sh .
+
+RUN pip install --no-cache-dir . && \
+    rm -rf /root/.cache/pip && \
+    chmod +x railway_start.sh
+
+EXPOSE 8000 8501
+
+CMD ["./railway_start.sh"]

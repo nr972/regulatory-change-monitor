@@ -1,0 +1,58 @@
+profiles:
+  - name: "CyberShield Solutions (Sample)"
+    description: "A mid-size cybersecurity SaaS company providing threat detection, incident response, and compliance automation solutions to enterprise customers globally."
+    is_default: true
+    industries:
+      - cybersecurity
+      - saas
+      - cloud_services
+      - enterprise_software
+    jurisdictions:
+      - us_federal
+      - us_ca
+      - us_ny
+      - eu
+      - uk
+    data_types_processed:
+      - PII
+      - employee_data
+      - security_logs
+      - threat_intelligence
+      - network_metadata
+      - authentication_credentials
+    ai_systems:
+      - threat_detection_ml
+      - automated_incident_response
+      - behavioral_analytics
+      - phishing_detection_nlp
+    business_activities:
+      - data_processing
+      - cloud_hosting
+      - security_monitoring
+      - incident_response
+      - compliance_reporting
+    compliance_frameworks:
+      - SOC2
+      - GDPR
+      - CCPA
+      - NIST_CSF
+      - ISO27001
+      - HIPAA
+      - PCI_DSS
+      - NIS2
+    keywords:
+      - cybersecurity
+      - data breach
+      - incident reporting
+      - AI governance
+      - privacy
+      - data protection
+      - artificial intelligence
+      - machine learning
+      - threat detection
+      - security operations
+      - vulnerability disclosure
+      - encryption
+      - access control
+      - cloud security
+      - supply chain security

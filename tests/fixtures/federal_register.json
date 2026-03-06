@@ -1,0 +1,29 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "document_number": "2026-04001",
+      "title": "Cybersecurity Risk Management Requirements for Financial Institutions",
+      "abstract": "This proposed rule would require covered financial institutions to implement comprehensive cybersecurity risk management programs, including incident detection, response planning, and third-party risk assessment.",
+      "html_url": "https://www.federalregister.gov/documents/2026/03/01/2026-04001/cybersecurity-risk-management",
+      "publication_date": "2026-03-01",
+      "agencies": [
+        {"name": "Securities and Exchange Commission", "id": 466}
+      ],
+      "type": "Proposed Rule",
+      "topics": ["cybersecurity", "financial-institutions", "risk-management"]
+    },
+    {
+      "document_number": "2026-03890",
+      "title": "Privacy Impact Assessment Requirements for Federal Agencies Using AI",
+      "abstract": "Final rule establishing mandatory privacy impact assessments for federal agencies deploying artificial intelligence systems that process personally identifiable information.",
+      "html_url": "https://www.federalregister.gov/documents/2026/02/28/2026-03890/privacy-impact-assessment-ai",
+      "publication_date": "2026-02-28",
+      "agencies": [
+        {"name": "Office of Management and Budget", "id": 412}
+      ],
+      "type": "Rule",
+      "topics": ["privacy", "artificial-intelligence", "federal-agencies"]
+    }
+  ]
+}

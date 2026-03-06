@@ -1,0 +1,167 @@
+[
+  {
+    "external_id": "sample-001",
+    "title": "Final Rule: Enhanced Cybersecurity Incident Reporting for Critical Infrastructure",
+    "summary": "CISA finalizes rule requiring critical infrastructure entities to report cybersecurity incidents within 24 hours and ransomware payments within 72 hours. Applies to entities in 16 critical infrastructure sectors.",
+    "url": "https://example.gov/sample/cyber-incident-reporting",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "Cybersecurity and Infrastructure Security Agency (CISA)",
+    "document_type": "final_rule",
+    "topics": ["cybersecurity", "incident-reporting", "critical-infrastructure", "ransomware"],
+    "published_at": "2026-02-28T10:00:00Z"
+  },
+  {
+    "external_id": "sample-002",
+    "title": "EU AI Act: Implementing Regulation on High-Risk AI System Requirements",
+    "summary": "The European Commission adopts implementing regulation specifying technical standards for high-risk AI systems under the EU AI Act, including requirements for risk management, data governance, transparency, and human oversight.",
+    "url": "https://example.eu/sample/ai-act-implementing",
+    "jurisdiction": "eu",
+    "regulatory_body": "European Commission",
+    "document_type": "final_rule",
+    "topics": ["artificial-intelligence", "AI-governance", "high-risk-AI", "transparency"],
+    "published_at": "2026-02-25T09:00:00Z"
+  },
+  {
+    "external_id": "sample-003",
+    "title": "California CPPA: Updated CCPA Enforcement Guidelines on Automated Decision-Making",
+    "summary": "The California Privacy Protection Agency issues updated enforcement guidelines addressing automated decision-making technology under the CCPA, including requirements for opt-out mechanisms and access to decision logic.",
+    "url": "https://example.ca.gov/sample/ccpa-admt-guidelines",
+    "jurisdiction": "us_ca",
+    "regulatory_body": "California Privacy Protection Agency (CPPA)",
+    "document_type": "guidance",
+    "topics": ["privacy", "automated-decision-making", "CCPA", "consumer-rights"],
+    "published_at": "2026-02-20T14:30:00Z"
+  },
+  {
+    "external_id": "sample-004",
+    "title": "UK ICO: New Guidance on AI and Data Protection Compliance",
+    "summary": "The Information Commissioner's Office publishes comprehensive guidance on how organizations deploying AI systems can comply with UK GDPR requirements, covering lawful basis, DPIAs, and transparency obligations.",
+    "url": "https://example.ico.org.uk/sample/ai-dp-guidance",
+    "jurisdiction": "uk",
+    "regulatory_body": "Information Commissioner's Office (ICO)",
+    "document_type": "guidance",
+    "topics": ["artificial-intelligence", "data-protection", "UK-GDPR", "transparency"],
+    "published_at": "2026-02-18T11:00:00Z"
+  },
+  {
+    "external_id": "sample-005",
+    "title": "NY DFS: Amendments to Cybersecurity Requirements for Financial Services Companies",
+    "summary": "The New York Department of Financial Services proposes amendments to 23 NYCRR 500, expanding cybersecurity governance requirements, adding incident notification timelines, and requiring enhanced access controls.",
+    "url": "https://example.dfs.ny.gov/sample/500-amendments",
+    "jurisdiction": "us_ny",
+    "regulatory_body": "NY Department of Financial Services (DFS)",
+    "document_type": "proposed_rule",
+    "topics": ["cybersecurity", "financial-services", "access-control", "governance"],
+    "published_at": "2026-02-15T16:00:00Z"
+  },
+  {
+    "external_id": "sample-006",
+    "title": "SEC: Proposed Rule on AI-Related Disclosures for Public Companies",
+    "summary": "The SEC proposes new disclosure requirements for public companies using AI in material business operations, including risk factors, governance structures, and performance metrics related to AI systems.",
+    "url": "https://example.sec.gov/sample/ai-disclosures",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "Securities and Exchange Commission (SEC)",
+    "document_type": "proposed_rule",
+    "topics": ["artificial-intelligence", "disclosure", "corporate-governance", "securities"],
+    "published_at": "2026-02-12T10:00:00Z"
+  },
+  {
+    "external_id": "sample-007",
+    "title": "EU NIS2 Directive: Technical Guidance on Incident Reporting Standards",
+    "summary": "ENISA publishes technical guidance implementing NIS2 incident reporting standards, specifying classification criteria, reporting timelines, and cross-border notification procedures for essential and important entities.",
+    "url": "https://example.enisa.eu/sample/nis2-incident-reporting",
+    "jurisdiction": "eu",
+    "regulatory_body": "European Union Agency for Cybersecurity (ENISA)",
+    "document_type": "guidance",
+    "topics": ["cybersecurity", "incident-reporting", "NIS2", "critical-infrastructure"],
+    "published_at": "2026-02-10T08:00:00Z"
+  },
+  {
+    "external_id": "sample-008",
+    "title": "FTC: Enforcement Action Against Data Broker for Unauthorized Sale of Geolocation Data",
+    "summary": "The FTC settles with a major data broker over allegations of selling precise geolocation data of consumers to third parties without obtaining proper consent, resulting in a $12M fine and data deletion requirements.",
+    "url": "https://example.ftc.gov/sample/data-broker-enforcement",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "Federal Trade Commission (FTC)",
+    "document_type": "enforcement_action",
+    "topics": ["privacy", "data-brokers", "geolocation", "enforcement", "consumer-protection"],
+    "published_at": "2026-02-08T13:00:00Z"
+  },
+  {
+    "external_id": "sample-009",
+    "title": "UK FCA: Consultation on AI Use in Financial Services Decision-Making",
+    "summary": "The Financial Conduct Authority opens consultation on proposed rules governing the use of AI and machine learning in financial services decision-making, including credit scoring, fraud detection, and claims processing.",
+    "url": "https://example.fca.org.uk/sample/ai-financial-consultation",
+    "jurisdiction": "uk",
+    "regulatory_body": "Financial Conduct Authority (FCA)",
+    "document_type": "proposed_rule",
+    "topics": ["artificial-intelligence", "financial-services", "machine-learning", "consumer-protection"],
+    "published_at": "2026-02-05T10:00:00Z"
+  },
+  {
+    "external_id": "sample-010",
+    "title": "NIST: Updated Cybersecurity Framework 2.1 Draft for Public Comment",
+    "summary": "NIST releases a draft update to the Cybersecurity Framework (CSF 2.1) incorporating supply chain risk management improvements, AI-specific security controls, and enhanced metrics for measuring cybersecurity program effectiveness.",
+    "url": "https://example.nist.gov/sample/csf-2-1-draft",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "National Institute of Standards and Technology (NIST)",
+    "document_type": "guidance",
+    "topics": ["cybersecurity", "NIST", "supply-chain", "AI-security", "risk-management"],
+    "published_at": "2026-02-01T09:00:00Z"
+  },
+  {
+    "external_id": "sample-011",
+    "title": "EU DORA: Final Technical Standards on ICT Risk Management",
+    "summary": "The European Supervisory Authorities publish final regulatory technical standards under the Digital Operational Resilience Act (DORA), detailing ICT risk management framework requirements for financial entities.",
+    "url": "https://example.eba.eu/sample/dora-rts",
+    "jurisdiction": "eu",
+    "regulatory_body": "European Banking Authority (EBA)",
+    "document_type": "final_rule",
+    "topics": ["cybersecurity", "financial-services", "DORA", "ICT-risk", "operational-resilience"],
+    "published_at": "2026-01-28T10:00:00Z"
+  },
+  {
+    "external_id": "sample-012",
+    "title": "California Data Broker Registration: Annual Compliance Deadline Reminder",
+    "summary": "The CPPA reminds data brokers operating in California of the annual registration and transparency report deadline, with updated guidance on reporting requirements for businesses using automated data collection.",
+    "url": "https://example.cppa.ca.gov/sample/data-broker-deadline",
+    "jurisdiction": "us_ca",
+    "regulatory_body": "California Privacy Protection Agency (CPPA)",
+    "document_type": "notice",
+    "topics": ["privacy", "data-brokers", "compliance", "registration"],
+    "published_at": "2026-01-25T15:00:00Z"
+  },
+  {
+    "external_id": "sample-013",
+    "title": "Department of Agriculture: Organic Certification Standards Update",
+    "summary": "The USDA updates organic certification standards for produce, modifying allowable substances list and inspection frequency requirements for certified organic producers.",
+    "url": "https://example.usda.gov/sample/organic-standards",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "United States Department of Agriculture (USDA)",
+    "document_type": "final_rule",
+    "topics": ["agriculture", "organic-certification", "food-safety"],
+    "published_at": "2026-01-20T10:00:00Z"
+  },
+  {
+    "external_id": "sample-014",
+    "title": "EPA: Revised Emission Standards for Light-Duty Vehicles",
+    "summary": "The EPA finalizes updated tailpipe emission standards for light-duty vehicles model years 2028-2032, establishing stricter limits for NOx and particulate matter emissions.",
+    "url": "https://example.epa.gov/sample/emission-standards",
+    "jurisdiction": "us_federal",
+    "regulatory_body": "Environmental Protection Agency (EPA)",
+    "document_type": "final_rule",
+    "topics": ["environment", "emissions", "vehicles", "air-quality"],
+    "published_at": "2026-01-15T11:00:00Z"
+  },
+  {
+    "external_id": "sample-015",
+    "title": "UK Procurement Act: New Requirements for Government Technology Contracts",
+    "summary": "New provisions under the UK Procurement Act 2023 come into force, establishing transparency requirements for government technology procurement including AI system acquisition and cloud service contracts.",
+    "url": "https://example.legislation.gov.uk/sample/procurement-tech",
+    "jurisdiction": "uk",
+    "regulatory_body": "UK Cabinet Office",
+    "document_type": "final_rule",
+    "topics": ["procurement", "government-contracts", "technology", "transparency"],
+    "published_at": "2026-01-10T09:00:00Z"
+  }
+]

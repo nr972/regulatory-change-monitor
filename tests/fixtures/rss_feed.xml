@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Test Regulatory Feed</title>
+  <link href="https://example.gov/feed" rel="self"/>
+  <updated>2026-03-01T12:00:00Z</updated>
+  <entry>
+    <id>https://example.gov/doc/2026-001</id>
+    <title>Proposed Rule: Enhanced Cybersecurity Incident Reporting Requirements</title>
+    <link href="https://example.gov/doc/2026-001"/>
+    <summary>The agency proposes amendments to existing cybersecurity incident reporting requirements for critical infrastructure entities, expanding the scope of reportable incidents and reducing the reporting timeline from 72 to 24 hours.</summary>
+    <published>2026-02-28T10:00:00Z</published>
+    <category term="cybersecurity"/>
+    <category term="incident-reporting"/>
+  </entry>
+  <entry>
+    <id>https://example.gov/doc/2026-002</id>
+    <title>Final Rule: AI Transparency in Consumer-Facing Products</title>
+    <link href="https://example.gov/doc/2026-002"/>
+    <summary>This final rule establishes disclosure requirements for companies deploying AI systems in consumer-facing products and services, requiring clear labeling and explanation of AI-driven decisions.</summary>
+    <content type="html">&lt;p&gt;The full text of the rule covers disclosure requirements including model cards, bias assessments, and human oversight mechanisms.&lt;/p&gt;</content>
+    <published>2026-02-25T09:00:00Z</published>
+    <category term="artificial-intelligence"/>
+    <category term="consumer-protection"/>
+  </entry>
+  <entry>
+    <id>https://example.gov/doc/2026-003</id>
+    <title>Notice: Request for Comments on Data Broker Regulation</title>
+    <link href="https://example.gov/doc/2026-003"/>
+    <summary>The commission seeks public comment on proposed regulations governing data brokers, including registration requirements, data minimization obligations, and consumer access rights.</summary>
+    <published>2026-02-20T14:30:00Z</published>
+    <category term="privacy"/>
+    <category term="data-brokers"/>
+  </entry>
+</feed>

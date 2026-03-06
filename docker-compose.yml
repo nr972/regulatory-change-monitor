@@ -1,0 +1,23 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///data/rcm.db
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    volumes:
+      - rcm-data:/app/data
+
+  frontend:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - RCM_API_URL=http://api:8000
+    command: ["streamlit", "run", "rcm_frontend/app.py", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"]
+    depends_on:
+      - api
+
+volumes:
+  rcm-data:
